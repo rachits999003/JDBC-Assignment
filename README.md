@@ -64,7 +64,9 @@ CREATE TABLE students (
 
 ## 🔑 MySQL Connection Configuration
 String mysqlUrl = "jdbc:mysql://localhost:3306/Student_db";
+
 String username = "root";
+
 String password = "your_password";
 
 🚀 How to Run the Project
